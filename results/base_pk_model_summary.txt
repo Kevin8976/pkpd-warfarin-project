@@ -1,0 +1,52 @@
+── nlmixr² FOCE[1m[31mi[39m[22m (outer: nlminb) ──
+
+          OBJF      AIC      BIC Log-likelihood Condition#(Cov) Condition#(Cor)
+FOCEi 439.6604 914.9676 939.6457      -450.4838        50.98084        1.675487
+
+── Time (sec $time): ──
+
+           setup optimize covariance table compress    other
+elapsed 0.002211 0.950977   0.950978  0.09    0.001 9.033834
+
+── Population Parameters ($parFixed or $parFixedDf): ──
+
+                Parameter  Est.     SE %RSE Back-transformed(95%CI) BSV(CV%)
+tka            typical ka -0.52  0.214 41.2    0.595 (0.391, 0.905)     72.0
+tcl     typical clearance    -2 0.0382  1.9    0.135 (0.125, 0.145)     29.2
+tv         typical volume  2.05 0.0326 1.59       7.74 (7.27, 8.26)     22.8
+add.err                    1.05                                1.05         
+        Shrink(SD)%
+tka          42.8% 
+tcl          5.54% 
+tv           12.7% 
+add.err            
+ 
+  Covariance Type ($covMethod): r,s
+  No correlations in between subject variability (BSV) matrix
+  Full BSV covariance ($omega) or correlation ($omegaR; diagonals=SDs) 
+  Distribution stats (mean/skewness/kurtosis/p-value) available in $shrink 
+  Information about run found ($runInfo):
+   • gradient problems with initial estimate and covariance; see $scaleInfo 
+   • last objective function was not at minimum, possible problems in optimization 
+   • ETAs were reset to zero during optimization; (Can control by foceiControl(resetEtaP=.)) 
+   • initial ETAs were nudged; (can control by foceiControl(etaNudge=., etaNudge2=)) 
+  Censoring ($censInformation): No censoring
+  Minimization message ($message):  
+    false convergence (8) 
+  In an ODE system, false convergence may mean "useless" evaluations were performed.
+  See https://tinyurl.com/yyrrwkce
+  It could also mean the convergence is poor, check results before accepting fit
+  You may also try a good derivative free optimization:
+    nlmixr2(...,control=list(outerOpt="bobyqa"))
+
+── Fit Data (object is a modified tibble): ──
+# A tibble: 251 × 22
+  ID     TIME    DV  PRED   RES  WRES IPRED   IRES  IWRES CPRED  CRES CWRES
+  <fct> <dbl> <dbl> <dbl> <dbl> <dbl> <dbl>  <dbl>  <dbl> <dbl> <dbl> <dbl>
+1 1       0.5   0    3.31 -3.31 -1.47  1.45 -1.45  -1.38   2.69 -2.69 -1.91
+2 1       1     1.9  5.73 -3.83 -1.21  2.71 -0.815 -0.772  4.91 -3.01 -1.53
+3 1       2     3.3  8.80 -5.50 -1.49  4.76 -1.46  -1.38   8.20 -4.90 -1.75
+# ℹ 248 more rows
+# ℹ 10 more variables: eta.ka <dbl>, eta.cl <dbl>, eta.v <dbl>, depot <dbl>,
+#   central <dbl>, ka <dbl>, cl <dbl>, v <dbl>, tad <dbl>, dosenum <dbl>
+# ℹ Use `print(n = ...)` to see more rows

@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# temp / autosave
+.~*
+*.tmp
+
+# R / RStudio
+.Rhistory
+.RData
+.Ruserdata
+
+# VS Code
+.vscode/
+
+# Python envs if any
+.venv/
+venv/
+env/
+
+# logs / cache
+*.log
+*_cache/
+
+# optional local docs
+*.docx

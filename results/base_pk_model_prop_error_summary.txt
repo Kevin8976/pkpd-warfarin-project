@@ -1,0 +1,47 @@
+── nlmixr² FOCE[1m[31mi[39m[22m (outer: bobyqa) ──
+
+          OBJF      AIC      BIC Log-likelihood Condition#(Cov) Condition#(Cor)
+FOCEi 474.4905 949.7977 974.4759      -467.8988        30.10876        2.320962
+
+── Time (sec $time): ──
+
+          setup optimize covariance table compress    other
+elapsed 0.00171  1.00388   1.003882 0.083    0.001 6.798528
+
+── Population Parameters ($parFixed or $parFixedDf): ──
+
+                 Parameter  Est.     SE  %RSE Back-transformed(95%CI) BSV(CV%)
+tka             typical ka -0.51 0.0915  17.9      0.6 (0.502, 0.718)     74.0
+tcl      typical clearance    -2 0.0245  1.23     0.136 (0.13, 0.143)     26.9
+tv          typical volume   2.1 0.0196 0.932       8.16 (7.85, 8.48)     19.4
+prop.err                   0.226                                0.226         
+         Shrink(SD)%
+tka           50.1% 
+tcl           3.33% 
+tv            21.7% 
+prop.err            
+ 
+  Covariance Type ($covMethod): r,s
+  No correlations in between subject variability (BSV) matrix
+  Full BSV covariance ($omega) or correlation ($omegaR; diagonals=SDs) 
+  Distribution stats (mean/skewness/kurtosis/p-value) available in $shrink 
+  Information about run found ($runInfo):
+   • gradient problems with covariance; see $scaleInfo 
+   • last objective function was not at minimum, possible problems in optimization 
+   • ETAs were reset to zero during optimization; (Can control by foceiControl(resetEtaP=.)) 
+   • initial ETAs were nudged; (can control by foceiControl(etaNudge=., etaNudge2=)) 
+  Censoring ($censInformation): No censoring
+  Minimization message ($message):  
+    Normal exit from bobyqa 
+
+── Fit Data (object is a modified tibble): ──
+# A tibble: 251 × 22
+  ID     TIME    DV  PRED   RES  WRES IPRED   IRES  IWRES CPRED  CRES CWRES
+  <fct> <dbl> <dbl> <dbl> <dbl> <dbl> <dbl>  <dbl>  <dbl> <dbl> <dbl> <dbl>
+1 1       0.5   0    3.16 -3.16 -1.56  1.25 -1.25  -4.43   2.47 -2.47 -2.85
+2 1       1     1.9  5.48 -3.58 -1.16  2.35 -0.452 -0.853  4.55 -2.65 -1.69
+3 1       2     3.3  8.40 -5.10 -1.35  4.19 -0.891 -0.943  7.76 -4.46 -1.74
+# ℹ 248 more rows
+# ℹ 10 more variables: eta.ka <dbl>, eta.cl <dbl>, eta.v <dbl>, depot <dbl>,
+#   central <dbl>, ka <dbl>, cl <dbl>, v <dbl>, tad <dbl>, dosenum <dbl>
+# ℹ Use `print(n = ...)` to see more rows
