@@ -1,0 +1,8 @@
+"id","time","amt","dv","dvid","evid","wt","age","sex","pk_conc_matched","baseline_pca","pca_ratio","change_from_baseline","supported_by_pk","use_for_indirect_benchmark","subject_label","time_since_first_pd","time_since_baseline","n_pd_rows","n_supported_rows","pk_support_fraction","has_time0_baseline","eligible_for_single_subject_modeling","R_sim","R_sim_ratio"
+29,0,0,100,"pca",0,80,22,"male",0,100,1,0,TRUE,TRUE,"ID_29",0,0,7,7,1,TRUE,TRUE,100,1
+29,24,0,39,"pca",0,80,22,"male",10.1,100,0.39,-61,TRUE,TRUE,"ID_29",24,24,7,7,1,TRUE,TRUE,100,1
+29,36,0,25,"pca",0,80,22,"male",8,100,0.25,-75,TRUE,TRUE,"ID_29",36,36,7,7,1,TRUE,TRUE,48.8034482758621,0.488034482758621
+29,48,0,16,"pca",0,80,22,"male",6,100,0.16,-84,TRUE,TRUE,"ID_29",48,48,7,7,1,TRUE,TRUE,30.0055898366606,0.300055898366606
+29,72,0,14,"pca",0,80,22,"male",4.9,100,0.14,-86,TRUE,TRUE,"ID_29",72,72,7,7,1,TRUE,TRUE,19.9188820326679,0.199188820326679
+29,96,0,15,"pca",0,80,22,"male",3.4,100,0.15,-85,TRUE,TRUE,"ID_29",96,96,7,7,1,TRUE,TRUE,25.9787235934664,0.259787235934664
+29,120,0,20,"pca",0,80,22,"male",2,100,0.2,-80,TRUE,TRUE,"ID_29",120,120,7,7,1,TRUE,TRUE,33.2042552813067,0.332042552813067

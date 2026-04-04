@@ -32,6 +32,7 @@ The analysis uses the standard warfarin dataset, which contains both PK and PD r
 
 The extracted PK and PD data contained no missing values in the original filtered response columns, although some later PD rows were outside PK coverage when matching concentration to PD time.
 
+
 ## Analysis Workflow
 
 The project followed a staged modeling workflow:
@@ -47,12 +48,6 @@ The project followed a staged modeling workflow:
 9. **Validate the final benchmark against subject-level PD trajectories**
 
 This progression was intentionally designed to move from descriptive analysis toward increasingly mechanistic interpretation.
-
-## PK Model Development and Selection
-
-### Overview
-
-To establish a practical base population PK model for the warfarin dataset, three candidate one-compartment oral models were evaluated. All candidate models used first-order absorption and first-order elimination, but differed in optimization strategy and residual error specification.
 
 ## Key Results
 
@@ -79,10 +74,12 @@ A simple and effective figure layout is shown below.
 
 ![Final indirect-response benchmark compared with observed mean PD](results/warfarin_final_indirect_response_benchmark.png)
 
-These two figures provide a compact visual summary of the project: the PD spaghetti plot shows the core decline-and-recovery behavior in the raw response data, and the final indirect-response benchmark figure shows that a turnover-based mechanistic model can reproduce the mean PD trajectory well.
 
+## PK Model Development and Selection
 
+### Overview
 
+To establish a practical base population PK model for the warfarin dataset, three candidate one-compartment oral models were evaluated. All candidate models used first-order absorption and first-order elimination, but differed in optimization strategy and residual error specification.
 
 ### Candidate models
 

@@ -1,0 +1,4 @@
+"id","subject_label","subject_type","baseline_pca","min_pca_ratio","best_model","kout","Imax","IC50","interpretation","delta_kout","delta_Imax","delta_IC50"
+29,"ID_29","standard_case",100,0.14,"H_slower_recovery_plus_deeper",0.055,0.995,0.9,"stronger inhibition + slightly slower recovery",0.005,0.015,-0.6
+24,"ID_24","standard_case",100,0.15,"B_ID29_direction",0.055,0.995,0.9,"stronger inhibition + slightly slower recovery",0.005,0.015,-0.6
+4,"ID_04","extreme_case",100,0.09,"E_even_deeper_extreme",0.055,0.999,0.7,"even deeper inhibition + slightly slower recovery",0.005,0.019,-0.8

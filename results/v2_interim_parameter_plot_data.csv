@@ -1,0 +1,10 @@
+"subject_label","parameter","value"
+"ID_29","kout",0.055
+"ID_24","kout",0.055
+"ID_04","kout",0.055
+"ID_29","Imax",0.995
+"ID_24","Imax",0.995
+"ID_04","Imax",0.999
+"ID_29","IC50",0.9
+"ID_24","IC50",0.9
+"ID_04","IC50",0.7
