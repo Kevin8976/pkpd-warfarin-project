@@ -491,3 +491,27 @@ Potential next steps for this project include:
 - adding formal diagnostic outputs and fit-comparison workflows for a more complete PK-PD modeling package
 
 Overall, the project now provides a strong exploratory and mechanistic foundation for a more formal population PK-PD modeling workflow.
+
+## V2 Interim Subject-Level Variability Findings
+
+V2 extended the indirect-response benchmark from the mean PD profile to the subject level using fine-grid simulation. Three representative subjects (`ID_29`, `ID_24`, and `ID_04`) were examined in detail. The subject-level results showed that the population-like benchmark was not the preferred explanation for any of the three subjects.
+
+In both `ID_29` and `ID_24`, better fits were obtained with stronger inhibition and slightly slower recovery than the population-like benchmark. In the more extreme suppression case `ID_04`, the same overall direction still applied, but an even deeper inhibition profile was required. These findings suggest that individual variability in the warfarin PD response may be driven mainly by differences in inhibition depth, with smaller but potentially meaningful differences in recovery dynamics.
+
+![V2 subject-level parameter comparison](results/v2_interim_subject_parameter_comparison.png)
+
+![Observed suppression depth vs selected IC50](results/v2_interim_suppression_depth_vs_ic50.png)
+
+
+
+V2 Interim Subject-Level Variability Summary
+
+After establishing a population-level indirect-response benchmark in V1, V2 extended the analysis to the individual-subject level using fine-grid simulation and subject-specific exploratory tuning. Three representative subjects were examined in detail: two standard cases (ID_29 and ID_24) and one more extreme suppression case (ID_04).
+
+A key technical finding was that coarse time-step simulation could substantially distort early-phase PD behavior. In ID_29, switching from coarse-grid to fine-grid simulation dramatically improved the fit, especially at 24 h, showing that part of the early mismatch was numerical rather than structural. This supported continued use of the indirect-response framework while shifting attention toward subject-level parameter variability.
+
+Across the three checked subjects, the population-like benchmark was not the preferred explanation for any subject. Instead, all three subjects favored stronger drug-driven inhibition than the population-like benchmark. In the two standard cases (ID_29 and ID_24), the best-performing direction was a combination of stronger inhibition and slightly slower recovery, with selected parameter values of approximately kout = 0.055, Imax = 0.995, and IC50 = 0.9. In the more extreme case (ID_04), the same overall direction still held, but an even stronger inhibition profile was needed, with Imax = 0.999 and IC50 = 0.7.
+
+These results suggest that subject-level variability in the warfarin PD response may be expressed primarily along an inhibition-depth axis, with modest additional variability in recovery speed. In other words, the current V2 evidence supports a consistent mechanistic pattern: relative to the population-like benchmark, multiple subjects are better explained by deeper suppression, and some subjects—especially more extreme responders—may require even stronger effective inhibition.
+
+At this stage, V2 remains exploratory rather than a formal mixed-effects population PK/PD fit. However, it has already provided an important bridge between the V1 mean-profile benchmark and future subject-level or population-with-variability modeling. The current findings support the idea that the indirect-response structure remains mechanistically appropriate, while parameter variability—especially in Imax, IC50, and to a lesser extent kout—is likely necessary to explain subject-to-subject differences.
